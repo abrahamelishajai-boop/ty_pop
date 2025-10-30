@@ -14,3 +14,4 @@ pd.set_option('display.max_columns',None)
 ty_graph = sn.scatterplot(ty_pop.head(10),x='name',y='popularity')
 ty_graph.set_xlabel('Name',fontsize=5)
 plt.show()
+#adsfasdf
